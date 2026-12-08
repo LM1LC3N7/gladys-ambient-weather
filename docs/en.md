@@ -125,5 +125,6 @@ Built after the official
 [Ambient Weather API documentation](https://ambientweather.docs.apiary.io/)
 and [aioambient](https://github.com/bachya/aioambient) (MIT, Aaron Bach), the
 Python client Home Assistant uses: endpoints, field names, rate limits,
-realtime protocol, public stations. Ambient Weather is a trademark of its
-owner; this connector is free and unofficial.
+realtime protocol, public stations.
+
+Ambient Weather and its logo are trademarks of Ambient, LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ambient, LLC.

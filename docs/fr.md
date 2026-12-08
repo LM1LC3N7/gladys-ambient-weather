@@ -131,6 +131,6 @@ Construit d'après la
 [documentation officielle de l'API Ambient Weather](https://ambientweather.docs.apiary.io/)
 et [aioambient](https://github.com/bachya/aioambient) (MIT, Aaron Bach), le
 client Python qu'utilise Home Assistant : points d'accès, noms des champs,
-limites de débit, protocole temps réel, stations publiques. Ambient Weather
-est une marque de son propriétaire ; ce connecteur est gratuit et non
-officiel.
+limites de débit, protocole temps réel, stations publiques.
+
+Ambient Weather et son logo sont des marques de Ambient, LLC. Cette intégration est non officielle, sans lien avec Ambient, LLC ni approuvée par Ambient, LLC.

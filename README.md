@@ -68,4 +68,6 @@ builds the multi-arch image to GHCR and publishes the GitHub Release.
 
 ## License
 
-Apache-2.0. Ambient Weather is a trademark of its owner.
+Apache-2.0.
+
+Ambient Weather and its logo are trademarks of Ambient, LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Ambient, LLC.

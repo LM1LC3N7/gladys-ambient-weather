@@ -29,6 +29,7 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; https://ambientweather.com/patents-trademarks lists the marks (owner Ambient, LLC) with no usage prohibition; logo from the site header https://ambientweather.com/media/logo/stores/8/ambientweather-logo2.png
 - **SDK `^0.16.0`** (2026-11-03, migration wave 6): it adds the ai, tts and
   music types; no effect here (`poll_frequency` unused, the devices carry
   `should_poll: false`). Every feature already had a numeric `min` and `max`;
